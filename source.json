@@ -1,0 +1,47 @@
+{
+  "name": "CortEX builds",
+  "identifier": "io.github.fettucciny.cortex-builds",
+  "subtitle": "Personal Cort:EX builds",
+  "description": "Personal build of Cort:EX (E-Hentai / nhentai viewer) with nhentai as the default, popular sorts, a separate nhentai search, AI-generated filter, For You, and an English UI.",
+  "iconURL": "https://raw.githubusercontent.com/Fettucciny/CortEX-builds/main/icon.png",
+  "website": "https://github.com/Fettucciny/CortEX-builds",
+  "tintColor": "#FF6A00",
+  "apps": [
+    {
+      "name": "Cort:EX",
+      "bundleIdentifier": "com.kanayayuutou.CortEX",
+      "developerName": "CielDevApp (modified build)",
+      "subtitle": "E-Hentai / nhentai viewer",
+      "localizedDescription": "Personal build of Cort:EX (E-Hentai / nhentai viewer) with nhentai as the default, popular sorts, a separate nhentai search, AI-generated filter, For You, and an English UI.",
+      "iconURL": "https://raw.githubusercontent.com/Fettucciny/CortEX-builds/main/icon.png",
+      "tintColor": "#FF6A00",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.52",
+          "buildVersion": "52",
+          "date": "2026-12-08T00:41:24+00:00",
+          "localizedDescription": "Move the default translation and OCR server address",
+          "downloadURL": "https://raw.githubusercontent.com/Fettucciny/CortEX-builds/main/CortEX-1.0.52.ipa",
+          "size": 13214107,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "1.0.52",
+      "versionDate": "2026-12-08T00:41:24+00:00",
+      "versionDescription": "Move the default translation and OCR server address",
+      "downloadURL": "https://raw.githubusercontent.com/Fettucciny/CortEX-builds/main/CortEX-1.0.52.ipa",
+      "size": 13214107,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan ISBN/EAN barcodes to add books to your wishlist.",
+          "NSFaceIDUsageDescription": "Used to unlock the app",
+          "NSLocalNetworkUsageDescription": "Used to reach your own translation server on your home network."
+        }
+      }
+    }
+  ],
+  "news": []
+}
